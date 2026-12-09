@@ -1002,11 +1002,20 @@ ul {
   border: 1px solid var(--line);
 }
 
-.article-video figcaption {
-  margin-top: 8px;
-  color: var(--muted);
-  font-family: var(--mono);
-  font-size: 11px;
+.spoiler {
+  padding: 1px 6px;
+  color: transparent;
+  background: var(--line);
+  border-radius: 2px;
+  cursor: pointer;
+  transition: color 0.2s, background-color 0.2s;
+}
+
+.spoiler:hover,
+.spoiler:focus {
+  color: var(--text-strong);
+  background: var(--surface-raised);
+  outline: none;
 }
 
 .article-contents {
