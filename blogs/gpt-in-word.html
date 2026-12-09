@@ -125,7 +125,7 @@
             <p>Answer: <em>very small</em></p>
             <p>My original plan was to load the actual GPT2 weights but the size would be far too much than what Word can reasonably handle so I had to restructure my plan.</p>
             <ol>
-              <li>Firstly, instead of creating a table of position embeddings I decided to use <a href="https://arxiv.org/abs/2108.12409"><strong>ALiBI</strong></a>, basically just subtracting a distance penalty inside attention.</li>
+              <li>Firstly, instead of creating a table of position embeddings I decided to use <a href="https://arxiv.org/abs/2108.12409"><strong>ALiBi</strong></a>, basically just subtracting a distance penalty inside attention.</li>
               <li>Word has no constant <code>e</code> or an <code>EXP</code> function so every <code>eˣ</code> is written as <code>(2.718281828459045)ˣ</code>, which is more or less ok for 14 digits.</li>
               <li><a href="https://arxiv.org/abs/1910.07467">RMSNorm</a> is fully folded into the weights so Word doesn't compute it.</li>
               <li>The max size I could reasonably aim for in a reasonable time was:
@@ -184,7 +184,7 @@
             <p>So of course I thought something had gone wrong, but that was the output I got in python too.</p>
             <section aria-labelledby="intelligible-gibberish" class="article-section">
               <h3 id="intelligible-gibberish" tabindex="-1">Intelligible Gibberish</h3>
-              <p>Version two was trained to predict words: the most common 1023 words Elon Musk has said (not 1024, because had to define <code>&lt;unk&gt;</code>, which it's banned from saying). And now we have a senile comedian, here are it's first few jokes:</p>
+              <p>Version two was trained to predict words: the most common 1023 words Elon Musk has said (not 1024, because had to define <code>&lt;unk&gt;</code>, which it's banned from saying). And now we have a senile comedian, here are its first few jokes:</p>
               <blockquote>
                 <p>the media is the only reason a mind virus is absolutely the news.</p>
               </blockquote>
@@ -192,7 +192,7 @@
                 <p>the future of humanity is not really needed.</p>
               </blockquote>
               <blockquote>
-                <p>he new york times is almost every one of the software release.</p>
+                <p>the new york times is almost every one of the software release.</p>
               </blockquote>
               <p>It also learned his actual favourite move, the one-word reply. A lot of its lines are just "exactly", "interesting" or "agreed".</p>
             </section>
