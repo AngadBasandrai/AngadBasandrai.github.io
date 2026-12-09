@@ -974,6 +974,41 @@ ul {
   background: transparent;
 }
 
+.article-copy blockquote {
+  margin: 0 0 22px;
+  padding: 2px 0 2px 18px;
+  border-left: 2px solid var(--accent);
+  color: var(--text-strong);
+  font-style: italic;
+}
+
+.article-copy blockquote p {
+  margin-bottom: 6px;
+}
+
+.article-copy blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+.article-video {
+  margin: 26px 0;
+}
+
+.article-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+
+.article-video figcaption {
+  margin-top: 8px;
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 11px;
+}
+
 .article-contents {
   grid-column: 2;
   grid-row: 1;
