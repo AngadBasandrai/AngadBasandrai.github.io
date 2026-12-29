@@ -221,6 +221,7 @@ ul {
 .sidebar-links a,
 .identity-links a,
 .links a,
+.research-status a,
 .section-header > a,
 .article-copy a,
 .article-back,
@@ -521,6 +522,12 @@ ul {
 
 .project-body {
   padding: 4px 36px 25px 57px;
+}
+
+.research-status {
+  margin-bottom: 12px;
+  color: var(--text);
+  font-size: 12px;
 }
 
 .project-body ul,
