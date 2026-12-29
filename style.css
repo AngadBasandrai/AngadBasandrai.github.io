@@ -221,7 +221,7 @@ ul {
 .sidebar-links a,
 .identity-links a,
 .links a,
-.research-status a,
+.project-tagline a,
 .section-header > a,
 .article-copy a,
 .article-back,
@@ -463,7 +463,7 @@ ul {
   border-top: 1px solid var(--line-soft);
 }
 
-.project {
+.project-item {
   border-bottom: 1px solid var(--line);
 }
 
@@ -472,7 +472,7 @@ ul {
   display: grid;
   grid-template-columns: 34px minmax(120px, 0.8fr) minmax(190px, 1.5fr) minmax(130px, auto);
   align-items: center;
-  gap: 14px;
+  gap: 4px 14px;
   min-height: 54px;
   padding: 11px 34px 11px 9px;
   color: var(--muted);
@@ -520,14 +520,24 @@ ul {
   font-size: 10px;
 }
 
-.project-body {
-  padding: 4px 36px 25px 57px;
-}
-
-.research-status {
-  margin-bottom: 12px;
+.project-tagline {
+  grid-column: 2 / -1;
   color: var(--text);
   font-size: 12px;
+}
+
+.project-body {
+  padding: 4px 36px 0 57px;
+}
+
+.project-item .project-links {
+  margin-top: 0;
+  padding: 0 36px 16px 57px;
+}
+
+.project[open] + .project-links {
+  margin-top: 16px;
+  padding-bottom: 25px;
 }
 
 .project-body ul,
@@ -1263,7 +1273,15 @@ ul {
   }
 
   .project-body {
-    padding: 5px 10px 22px 36px;
+    padding: 5px 10px 0 36px;
+  }
+
+  .project-item .project-links {
+    padding: 0 10px 14px 36px;
+  }
+
+  .project[open] + .project-links {
+    padding-bottom: 22px;
   }
 
   .other-row {

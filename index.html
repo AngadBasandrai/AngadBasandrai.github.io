@@ -100,98 +100,113 @@
       </header>
 
       <div class="project-list">
-        <details class="project" open>
-          <summary>
-            <span class="project-id">01</span>
-            <strong>qirc</strong>
-            <span>rust, quantum computing</span>
-            <time>sep. 2026 - present</time>
-          </summary>
-          <div class="project-body">
-            <ul>
-              <li>implemented a qir compiler and built-in state-vector simulator from scratch in rust, supporting circuit validation, optimization, and execution.</li>
-              <li>implemented multi-format output, including openqasm 3, qir, json, and hardware-specific gate-set and qubit-layout transformations.</li>
-              <li>came third in <a href="https://segfault.compilertech.org/#finalists">SegFault 2026</a>.</li>
-            </ul>
-            <div class="links">
-              <a href="https://github.com/AngadBasandrai/qirc" target="_blank" rel="noopener">github</a>
-              <a href="https://angadbasandrai.github.io/qirc/" target="_blank" rel="noopener">web</a>
-              <a href="https://angadbasandrai.github.io/qirc/book/" target="_blank" rel="noopener">docs</a>
-              <a href="https://pypi.org/project/qirc/" target="_blank" rel="noopener">PyPI</a>
-              <a href="https://crates.io/crates/qirc-compiler" target="_blank" rel="noopener">crates.io</a>
+        <div class="project-item">
+          <details class="project" open>
+            <summary>
+              <span class="project-id">01</span>
+              <strong>qirc</strong>
+              <span>rust, quantum computing</span>
+              <time>sep. 2026 - present</time>
+              <small class="project-tagline">qir compiler that beat the SOTA in Oct 2026, and came third at SegFault 2026</small>
+            </summary>
+            <div class="project-body">
+              <ul>
+                <li>implemented a qir compiler and built-in state-vector simulator from scratch in rust, supporting circuit validation, optimization, and execution.</li>
+                <li>implemented multi-format output, including openqasm 3, qir, json, and hardware-specific gate-set and qubit-layout transformations.</li>
+                <li>came third in <a href="https://segfault.compilertech.org/#finalists">SegFault 2026</a>.</li>
+              </ul>
             </div>
+          </details>
+          <div class="links project-links">
+            <a href="https://github.com/AngadBasandrai/qirc" target="_blank" rel="noopener">github</a>
+            <a href="https://angadbasandrai.github.io/qirc/" target="_blank" rel="noopener">web</a>
+            <a href="https://angadbasandrai.github.io/qirc/book/" target="_blank" rel="noopener">docs</a>
+            <a href="https://pypi.org/project/qirc/" target="_blank" rel="noopener">PyPI</a>
+            <a href="https://crates.io/crates/qirc-compiler" target="_blank" rel="noopener">crates.io</a>
           </div>
-        </details>
+        </div>
 
-        <details class="project">
-          <summary>
-            <span class="project-id">02</span>
-            <strong>syrix</strong>
-            <span>rust, opengl</span>
-            <time>july 2026</time>
-          </summary>
-          <div class="project-body">
-            <ul>
-              <li>implemented a from-scratch browser engine in rust, integrating 6 subsystems spanning html parsing, dom representation, layout, graphics, utilities, and browser chrome.</li>
-              <li>built a rendering pipeline that converts parsed dom trees into layout boxes and display commands before rasterising pages through an opengl renderer.</li>
-              <li>implemented 4 browser interactions: url navigation, hyperlink resolution, page reload, and home-page.</li>
-            </ul>
-            <div class="links"><a href="https://github.com/AngadBasandrai/syrix" target="_blank" rel="noopener">github</a></div>
-          </div>
-        </details>
-
-        <details class="project">
-          <summary>
-            <span class="project-id">03</span>
-            <strong>2d physics engine</strong>
-            <span>c++, opengl, glfw</span>
-            <time>sep. 2025 - july 2026</time>
-          </summary>
-          <div class="project-body">
-            <ul>
-              <li>implemented a real-time 2d physics engine using c++, opengl, and glfw, with rk4 numerical integration.</li>
-              <li>optimised the simulation pipeline to support 1,000+ bodies at 60+ fps during real-time execution.</li>
-              <li>implemented collision detection and physics-based interactions for simulated bodies.</li>
-            </ul>
-            <div class="links"><a href="https://github.com/AngadBasandrai/physics-engine/releases/tag/v1.0" target="_blank" rel="noopener">github</a></div>
-          </div>
-        </details>
-
-        <details class="project">
-          <summary>
-            <span class="project-id">04</span>
-            <strong>tune-ai</strong>
-            <span>python, peft, reinforcement learning</span>
-            <time>june 2026</time>
-          </summary>
-          <div class="project-body">
-            <ul>
-              <li>implemented a ppo-based prompt optimiser using qwen2.5-1.5b-instruct with lora fine-tuning and a groq-hosted llama 3.1 8b reward model.</li>
-              <li>trained the optimiser on synthetic noisy restaurant-order examples to improve prompt robustness.</li>
-              <li>used clipped policy and value losses with entropy regularisation and token-level advantage estimation.</li>
-            </ul>
-            <div class="links">
-              <a href="https://github.com/AngadBasandrai/tune-ai" target="_blank" rel="noopener">github</a>
-              <a href="blogs/tune-ai.html">read more</a>
+        <div class="project-item">
+          <details class="project">
+            <summary>
+              <span class="project-id">02</span>
+              <strong>syrix</strong>
+              <span>rust, opengl</span>
+              <time>july 2026</time>
+              <small class="project-tagline">tiny browser from scratch</small>
+            </summary>
+            <div class="project-body">
+              <ul>
+                <li>implemented a from-scratch browser engine in rust, integrating 6 subsystems spanning html parsing, dom representation, layout, graphics, utilities, and browser chrome.</li>
+                <li>built a rendering pipeline that converts parsed dom trees into layout boxes and display commands before rasterising pages through an opengl renderer.</li>
+                <li>implemented 4 browser interactions: url navigation, hyperlink resolution, page reload, and home-page.</li>
+              </ul>
             </div>
-          </div>
-        </details>
+          </details>
+          <div class="links project-links"><a href="https://github.com/AngadBasandrai/syrix" target="_blank" rel="noopener">github</a></div>
+        </div>
 
-        <details class="project">
-          <summary>
-            <span class="project-id">05</span>
-            <strong>PyScorch</strong>
-            <span>python, cuda</span>
-            <time>may 2026 - june 2026</time>
-          </summary>
-          <div class="project-body">
-            <ul>
-              <li>implemented a neural network library in python with cuda support for gpu-accelerated computation.</li>
-              <li>trained a neural network on mnist, achieving approximately 98% accuracy, comparable to pytorch while taking roughly twice the execution time.</li>
-            </ul>
-            <div class="links"><a href="https://github.com/AngadBasandrai/PyScorch" target="_blank" rel="noopener">github</a></div>
+        <div class="project-item">
+          <details class="project">
+            <summary>
+              <span class="project-id">03</span>
+              <strong>2d physics engine</strong>
+              <span>c++, opengl, glfw</span>
+              <time>sep. 2025 - july 2026</time>
+              <small class="project-tagline">1000+ bodies at 60+ fps in c++ and opengl using rk4 integration</small>
+            </summary>
+            <div class="project-body">
+              <ul>
+                <li>implemented a real-time 2d physics engine using c++, opengl, and glfw, with rk4 numerical integration.</li>
+                <li>optimised the simulation pipeline to support 1,000+ bodies at 60+ fps during real-time execution.</li>
+                <li>implemented collision detection and physics-based interactions for simulated bodies.</li>
+              </ul>
+            </div>
+          </details>
+          <div class="links project-links"><a href="https://github.com/AngadBasandrai/physics-engine/releases/tag/v1.0" target="_blank" rel="noopener">github</a></div>
+        </div>
+
+        <div class="project-item">
+          <details class="project">
+            <summary>
+              <span class="project-id">04</span>
+              <strong>tune-ai</strong>
+              <span>python, peft, reinforcement learning</span>
+              <time>june 2026</time>
+              <small class="project-tagline">ppo-based prompt optimiser using qwen2.5-1.5b</small>
+            </summary>
+            <div class="project-body">
+              <ul>
+                <li>implemented a ppo-based prompt optimiser using qwen2.5-1.5b-instruct with lora fine-tuning and a groq-hosted llama 3.1 8b reward model.</li>
+                <li>trained the optimiser on synthetic noisy restaurant-order examples to improve prompt robustness.</li>
+                <li>used clipped policy and value losses with entropy regularisation and token-level advantage estimation.</li>
+              </ul>
+            </div>
+          </details>
+          <div class="links project-links">
+            <a href="https://github.com/AngadBasandrai/tune-ai" target="_blank" rel="noopener">github</a>
+            <a href="blogs/tune-ai.html">read more</a>
           </div>
-        </details>
+        </div>
+
+        <div class="project-item">
+          <details class="project">
+            <summary>
+              <span class="project-id">05</span>
+              <strong>PyScorch</strong>
+              <span>python, cuda</span>
+              <time>may 2026 - june 2026</time>
+              <small class="project-tagline">from-scratch nn library in python with accuracy and speed comparable to pytorch</small>
+            </summary>
+            <div class="project-body">
+              <ul>
+                <li>implemented a neural network library in python with cuda support for gpu-accelerated computation.</li>
+                <li>trained a neural network on mnist, achieving approximately 98% accuracy, comparable to pytorch while taking roughly twice the execution time.</li>
+              </ul>
+            </div>
+          </details>
+          <div class="links project-links"><a href="https://github.com/AngadBasandrai/PyScorch" target="_blank" rel="noopener">github</a></div>
+        </div>
       </div>
 
       <div class="other-work">
@@ -212,46 +227,50 @@
       </header>
 
       <div class="project-list">
-        <details class="project research-entry" open>
-          <summary>
-            <span class="project-id">01</span>
-            <strong>Four-player fair-dice games: exact equilibria on six and seven outcomes and a support classification on eight outcomes</strong>
-            <span>cs.GT</span>
-            <time>oct. 2026</time>
-          </summary>
-          <div class="project-body">
-            <p class="research-status">accepted to <a href="https://yujor.fon.bg.ac.rs/index.php/yujor/issue/archive" target="_blank" rel="noopener">YUJOR</a></p>
-            <ul>
-              <li>reduced a four-player winner-take-all game over fixed-mean dice to a finite game on the vertices of the fixed-mean polytope (9, 10 and 16 vertices for 6, 7 and 8 outcomes), pruned by iterated strict dominance.</li>
-              <li>derived a linear necessary condition for Nash supports by relaxing independence, and excluded every other support profile with 35,260 rational certificates checked in exact arithmetic, independent of the LP solver.</li>
-              <li>proved there are exactly four equilibria on six and seven outcomes up to player permutation, including a strict asymmetric equilibrium in two-point strategies and a unique symmetric equilibrium with radical coordinates.</li>
-              <li>certified an equilibrium in each of the nine eight-outcome support profiles with Krawczyk inclusions in exact rational interval arithmetic, and proved global uniqueness in three of them with Z3's nonlinear real arithmetic.</li>
-            </ul>
-            <div class="links">
-              <a href="https://openreview.net/pdf?id=s3W4FR4wUm" target="_blank" rel="noopener">preprint</a>
+        <div class="project-item">
+          <details class="project research-entry" open>
+            <summary>
+              <span class="project-id">01</span>
+              <strong>Four-player fair-dice games: exact equilibria on six and seven outcomes and a support classification on eight outcomes</strong>
+              <span>cs.GT</span>
+              <time>oct. 2026</time>
+              <small class="project-tagline">accepted to <a href="https://yujor.fon.bg.ac.rs/index.php/yujor/issue/archive" target="_blank" rel="noopener">YUJOR</a></small>
+            </summary>
+            <div class="project-body">
+              <ul>
+                <li>reduced a four-player winner-take-all game over fixed-mean dice to a finite game on the vertices of the fixed-mean polytope (9, 10 and 16 vertices for 6, 7 and 8 outcomes), pruned by iterated strict dominance.</li>
+                <li>derived a linear necessary condition for Nash supports by relaxing independence, and excluded every other support profile with 35,260 rational certificates checked in exact arithmetic, independent of the LP solver.</li>
+                <li>proved there are exactly four equilibria on six and seven outcomes up to player permutation, including a strict asymmetric equilibrium in two-point strategies and a unique symmetric equilibrium with radical coordinates.</li>
+                <li>certified an equilibrium in each of the nine eight-outcome support profiles with Krawczyk inclusions in exact rational interval arithmetic, and proved global uniqueness in three of them with Z3's nonlinear real arithmetic.</li>
+              </ul>
             </div>
+          </details>
+          <div class="links project-links">
+            <a href="https://openreview.net/pdf?id=s3W4FR4wUm" target="_blank" rel="noopener">preprint</a>
           </div>
-        </details>
-        <details class="project research-entry">
-          <summary>
-            <span class="project-id">02</span>
-            <strong>Safe Opponent Exploitation in Colonel Blotto</strong>
-            <span>cs.GT</span>
-            <time>sep. 2026 - oct. 2026</time>
-          </summary>
-          <div class="project-body">
-            <ul>
-              <li>implemented a double oracle framework with dynamic programming best-response oracles and linear programming over the equilibrium polytope to identify safety-constrained exploitation strategies.</li>
-              <li>developed an exact solver for Colonel Blotto games containing up to 4.3 x 10<sup>12</sup> pure strategies without enumerating the complete strategy space.</li>
-              <li>characterised gift regions for unequal battlefield values and improved the equal-value divisibility condition from n | B to 2B/n in Z.</li>
-              <li>evaluated exploitation strategies against 4,510 human allocations from FiveThirtyEight Riddler Nation tournaments.</li>
-            </ul>
-            <div class="links">
-              <a href="https://github.com/AngadBasandrai/blotto-safe-exp" target="_blank" rel="noopener">github</a>
-              <a href="https://doi.org/10.20944/preprints202610.1298.v1" target="_blank" rel="noopener">preprint</a>
+        </div>
+        <div class="project-item">
+          <details class="project research-entry">
+            <summary>
+              <span class="project-id">02</span>
+              <strong>Safe Opponent Exploitation in Colonel Blotto</strong>
+              <span>cs.GT</span>
+              <time>sep. 2026 - oct. 2026</time>
+            </summary>
+            <div class="project-body">
+              <ul>
+                <li>implemented a double oracle framework with dynamic programming best-response oracles and linear programming over the equilibrium polytope to identify safety-constrained exploitation strategies.</li>
+                <li>developed an exact solver for Colonel Blotto games containing up to 4.3 x 10<sup>12</sup> pure strategies without enumerating the complete strategy space.</li>
+                <li>characterised gift regions for unequal battlefield values and improved the equal-value divisibility condition from n | B to 2B/n in Z.</li>
+                <li>evaluated exploitation strategies against 4,510 human allocations from FiveThirtyEight Riddler Nation tournaments.</li>
+              </ul>
             </div>
+          </details>
+          <div class="links project-links">
+            <a href="https://github.com/AngadBasandrai/blotto-safe-exp" target="_blank" rel="noopener">github</a>
+            <a href="https://doi.org/10.20944/preprints202610.1298.v1" target="_blank" rel="noopener">preprint</a>
           </div>
-        </details>
+        </div>
       </div>
     </section>
 
